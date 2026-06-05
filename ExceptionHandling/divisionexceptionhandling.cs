@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace ExceptionHandling
 {
-    internal class Program
+    internal class divisionexceptionhandling
     {
         static void Main(string[] args)
         {
