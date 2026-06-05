@@ -36,6 +36,10 @@ namespace ExceptionHandling
                 Console.WriteLine("an error occurred");
                 Console.WriteLine(ex.Message);
             }
+            finally
+            {
+                Console.WriteLine("thank you for using the division calculator");
+            }
         }
     }
 }
